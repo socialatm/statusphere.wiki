@@ -33,7 +33,7 @@ Paste the login code the you copied just above that and change it to:
 // Blank page
   router.get(
     '/blank',
-    handler(async (_req, res) => {
+    handler(async (req, res) => {
       return res.type('html').send(page(blank({})))
     })
   )
