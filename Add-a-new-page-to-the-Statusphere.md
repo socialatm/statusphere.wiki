@@ -58,5 +58,8 @@ Currently anybody can see the page. If we require the user to be logged in we'll
     })
   )
 ```
+## That's it
+
+We hope you find this helpful.
 
 
