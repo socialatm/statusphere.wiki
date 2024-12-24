@@ -8,3 +8,13 @@ Save it as **blank.ts** and add it to the **src/pages** folder
 
 Open the file [src/routes](https://github.com/socialatm/statusphere-example-app/blob/work-here/src/routes.ts)
 
+```
+// Login page
+  router.get(
+    '/login',
+    handler(async (_req, res) => {
+      return res.type('html').send(page(login({})))
+    })
+  )
+```
+
