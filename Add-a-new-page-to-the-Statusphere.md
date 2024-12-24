@@ -8,6 +8,10 @@ Save it as **blank.ts** and add it to the **src/pages** folder
 
 Open the file [src/routes.ts](https://github.com/socialatm/statusphere-example-app/blob/work-here/src/routes.ts)
 
+At the top of the page in the imports section add your new page:
+```
+import { blank } from '#/pages/blank'
+```
 Copy the login route:
 
 ```
