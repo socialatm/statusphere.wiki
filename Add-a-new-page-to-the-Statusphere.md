@@ -8,6 +8,8 @@ Save it as **blank.ts** and add it to the **src/pages** folder
 
 Open the file [src/routes](https://github.com/socialatm/statusphere-example-app/blob/work-here/src/routes.ts)
 
+Copy the login route:
+
 ```
 // Login page
   router.get(
