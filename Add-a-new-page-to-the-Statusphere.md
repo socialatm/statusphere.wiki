@@ -24,5 +24,15 @@ Go to the bottom of the page and you'll see this code:
 return router
 }
 ```
+Paste the login code the you copied just above that and change it to:
+```
+// Login page
+  router.get(
+    '/login',
+    handler(async (_req, res) => {
+      return res.type('html').send(page(login({})))
+    })
+  )
+```
 
 
