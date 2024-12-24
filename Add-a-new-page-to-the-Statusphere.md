@@ -6,7 +6,7 @@ Save it as **blank.ts** and add it to the **src/pages** folder
 
 ## Add the Page to the router
 
-Open the file [src/routes](https://github.com/socialatm/statusphere-example-app/blob/work-here/src/routes.ts)
+Open the file [src/routes.ts](https://github.com/socialatm/statusphere-example-app/blob/work-here/src/routes.ts)
 
 Copy the login route:
 
