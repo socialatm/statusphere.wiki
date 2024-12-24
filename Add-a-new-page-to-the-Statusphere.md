@@ -19,4 +19,10 @@ Copy the login route:
     })
   )
 ```
+Go to the bottom of the page and you'll see this code:
+```
+return router
+}
+```
+
 
