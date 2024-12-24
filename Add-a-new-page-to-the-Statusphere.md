@@ -38,5 +38,6 @@ Paste the login code the you copied just above that and change it to:
     })
   )
 ```
+Now start your server and go to [http://localhost:8080/blank](http://localhost:8080/blank) and you should see your new page.
 
 
