@@ -42,6 +42,21 @@ Now start your server and go to [http://localhost:8080/blank](http://localhost:8
 
 ## Login to see the page
 
-Currently anybody can see the page. If we require the user to be logged in we'll need to update the page handler: 
+Currently anybody can see the page. If we require the user to be logged in we'll need to update the page handler:
+```
+// Blank page
+  router.get(
+    '/blank',
+    handler(async (req, res) => {
+      // If the user is signed in, get an agent which communicates with their server
+      const agent = await getSessionAgent(req, res, ctx)
+      // If the user is not logged in send them to the login page.
+      if (!agent) {
+        return res.type('html').send(page(login({})))
+      }
+      return res.type('html').send(page(blank({})))
+    })
+  )
+```
 
 
