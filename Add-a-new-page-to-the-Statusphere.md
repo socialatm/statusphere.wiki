@@ -42,6 +42,6 @@ Now start your server and go to [http://localhost:8080/blank](http://localhost:8
 
 ## Login to see the page
 
-Currently anybody can see the page but 
+Currently anybody can see the page. If we require the user to be logged in we'll need to update the page handler: 
 
 
