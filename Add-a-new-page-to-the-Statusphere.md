@@ -26,11 +26,11 @@ return router
 ```
 Paste the login code the you copied just above that and change it to:
 ```
-// Login page
+// Blank page
   router.get(
-    '/login',
+    '/blank',
     handler(async (_req, res) => {
-      return res.type('html').send(page(login({})))
+      return res.type('html').send(page(blank({})))
     })
   )
 ```
