@@ -18,10 +18,10 @@ The `createIngester` function in **src/ingester.ts** creates a system that watch
     *  If valid, it stores the status in the database with details like:
 
         * The status URI (like a web address for the status)
-Who wrote it (authorDid)
-The actual status message
-When it was created
-When we found it (indexed it)
+        * Who wrote it (authorDid)
+        * The actual status message
+        * When it was created
+        * When we found it (indexed it)
 If a status with the same URI already exists, it updates the existing one instead of creating a duplicate
 
 2. When a status is deleted:
