@@ -30,7 +30,8 @@ The `createIngester` function in **src/ingester.ts** creates a system that watch
 
 **Important Logic Flows:** The code has three main paths:
 
-Create/Update path: Validates and saves new or updated statuses
-Delete path: Removes statuses that were deleted
-Error handling: Logs any problems that occur during these operations
+1. Create/Update path: Validates and saves new or updated statuses
+2. Delete path: Removes statuses that were deleted
+3. Error handling: Logs any problems that occur during these operations
+
 The code also includes filters to only watch for status-related events (specifically 'xyz.statusphere.status' collection) and ignores certain types of events (identity and account changes) to stay focused on its main job of tracking statuses.
