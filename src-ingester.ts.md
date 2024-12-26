@@ -6,6 +6,7 @@ Inputs: The function takes two inputs:
 
 * A database connection (db)
 * An ID resolver (idResolver) that helps work with user identities
+
 Outputs: It returns a new Firehose instance that actively monitors for status changes.
 
 How it works: The code sets up a watcher that springs into action when something happens to a status. Here's what it does in each case:
