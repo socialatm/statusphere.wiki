@@ -22,7 +22,7 @@ The `createIngester` function in **src/ingester.ts** creates a system that watch
         * The actual status message
         * When it was created
         * When we found it (indexed it)
-If a status with the same URI already exists, it updates the existing one instead of creating a duplicate
+    * If a status with the same URI already exists, it updates the existing one instead of creating a duplicate
 
 2. When a status is deleted:
 
