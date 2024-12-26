@@ -11,7 +11,7 @@ The `createIngester` function in **src/ingester.ts** creates a system that watch
 
 **How it works:** The code sets up a watcher that springs into action when something happens to a status. Here's what it does in each case:
 
-When a status is created or updated:
+1. When a status is created or updated:
 
 It gets the current time
 Checks if the status is valid
