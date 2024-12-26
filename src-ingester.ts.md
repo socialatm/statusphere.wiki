@@ -1,10 +1,4 @@
-
-
-
-Context
-— 2 items
-Claude 3.5 Sonnet (New)
-The createIngester function in src\ingester.ts creates a system that watches for and handles changes to status updates in a database. Let me break this down simply:
+The `createIngester` function in **src/ingester.ts** creates a system that watches for and handles changes to status updates in a database.
 
 Purpose: This code creates a monitoring system (called a Firehose) that watches for when statuses are created, updated, or deleted, and then makes corresponding changes in a SQLite database to keep everything in sync.
 
