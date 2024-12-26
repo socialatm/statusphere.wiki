@@ -28,7 +28,7 @@ The `createIngester` function in **src/ingester.ts** creates a system that watch
 
     * It simply removes that status from the database using its URI
 
-Important Logic Flows: The code has three main paths:
+**Important Logic Flows:** The code has three main paths:
 
 Create/Update path: Validates and saves new or updated statuses
 Delete path: Removes statuses that were deleted
