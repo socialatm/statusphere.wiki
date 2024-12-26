@@ -22,7 +22,8 @@ The actual status message
 When it was created
 When we found it (indexed it)
 If a status with the same URI already exists, it updates the existing one instead of creating a duplicate
-When a status is deleted:
+
+2. When a status is deleted:
 
 It simply removes that status from the database using its URI
 Important Logic Flows: The code has three main paths:
