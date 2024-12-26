@@ -13,11 +13,11 @@ The `createIngester` function in **src/ingester.ts** creates a system that watch
 
 1. When a status is created or updated:
 
-    * It gets the current time
+    *  It gets the current time
     *  Checks if the status is valid
     *  If valid, it stores the status in the database with details like:
 
-The status URI (like a web address for the status)
+        * The status URI (like a web address for the status)
 Who wrote it (authorDid)
 The actual status message
 When it was created
