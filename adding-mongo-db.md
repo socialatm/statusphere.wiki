@@ -23,6 +23,7 @@ Claude 3.5 Sonnet (New)
 Looking at the code, I notice that ctx.dbm is referenced but not properly imported or passed to the storage classes. Here's how to fix this:
 
 First, modify the class constructors to accept the MongoDB client:
+```ts
 import { MongoClient } from 'mongodb'
 
 export class StateStore implements NodeSavedStateStore {
@@ -34,7 +35,7 @@ export class SessionStore implements NodeSavedSessionStore {
   constructor(private db: Database, private dbm: MongoClient) {}
   // ... rest of the class
 }
-
+```
 Copy
 
 Apply
