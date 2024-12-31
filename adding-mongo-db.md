@@ -30,14 +30,3 @@ Apply
 
 This way you'll have access to both database clients in your storage classes. The MongoDB client (dbm) comes from the application context as shown in src/index.ts where it's initialized during server creation.
 
-
-
-Try again with different context
-Public knowledge only
-Current file only
-Add context...
-Avatar for socialatm
-Ray
-
-
-Skip to end
