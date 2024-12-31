@@ -42,8 +42,10 @@ Apply
 
 src\auth\storage.ts
 Then when creating instances of these stores in your application, pass both the Database and MongoClient:
+```
 const stateStore = new StateStore(db, ctx.dbm)
 const sessionStore = new SessionStore(db, ctx.dbm)
+```
 
 Copy
 
