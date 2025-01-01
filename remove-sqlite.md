@@ -29,6 +29,8 @@ src\db.ts
 
 That should get us started
 
+Once the file is corrected we'll remove it from this list until we get an empty page.
+
 
 
 
