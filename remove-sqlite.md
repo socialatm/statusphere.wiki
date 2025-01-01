@@ -1,7 +1,5 @@
 ## files that include: from '#/db'
 
-src\index.ts
-
 src\pages\home.ts
 
 ## files that include: sqlite
@@ -11,8 +9,6 @@ src\pages\home.ts
 package.json
 
 src\db.ts
-
-src\index.ts
 
 ## files that include: kysely
 
