@@ -1,7 +1,3 @@
-## files that include: from '#/db'
-
-src\pages\home.ts
-
 ## files that include: sqlite
 
 .env.template
