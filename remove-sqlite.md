@@ -2,8 +2,6 @@
 
 src\index.ts
 
-src\ingester.ts
-
 src\pages\home.ts
 
 ## files that include: sqlite
@@ -15,8 +13,6 @@ package.json
 src\db.ts
 
 src\index.ts
-
-src\ingester.ts
 
 ## files that include: kysely
 
