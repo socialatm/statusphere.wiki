@@ -6,10 +6,6 @@ src\pages\home.ts
 
 .env.template
 
-package.json
-
-src\db.ts
-
 ## files that include: kysely
 
 package.json
