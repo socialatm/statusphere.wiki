@@ -22,6 +22,16 @@ src\routes.ts
 
 ## files that include: kysely
 
+package.json
+
+src\db.ts
+
+
+***
+
+That should get us started
+
+
 
 
 
