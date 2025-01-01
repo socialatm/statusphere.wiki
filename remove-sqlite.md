@@ -8,3 +8,15 @@ src\pages\home.ts
 
 ## files that include: sqlite
 
+.env.template
+
+package.json
+
+src\db.ts
+
+src\index.ts
+
+src\ingester.ts
+
+
+
