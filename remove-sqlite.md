@@ -6,3 +6,5 @@ src\ingester.ts
 
 src\pages\home.ts
 
+## files that include: sqlite
+
