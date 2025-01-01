@@ -8,10 +8,6 @@ src\pages\home.ts
 
 ## files that include: kysely
 
-package.json
-
-src\db.ts
-
 also src\lib\env.ts - search DB_PATH
 
 
