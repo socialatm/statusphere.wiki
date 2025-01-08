@@ -12,3 +12,15 @@
 			const { feed: postsArray, cursor: nextPage } = feed.data;
 			console.log(postsArray);
 ```
+
+### get the default Bluesky feeds
+
+```
+const defaultFeeds = await agent.app.bsky.feed.getFeedGenerators({
+  feeds: [
+    'at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.generator/whats-hot',
+    'at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.generator/following',
+    'at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.generator/for-you'
+  ]
+});
+```
