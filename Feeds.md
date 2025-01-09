@@ -27,6 +27,8 @@ const defaultFeeds = await agent.app.bsky.feed.getFeedGenerators({
 });
 ```
 ### Get your saved feeds
+
+returns an array of the actors preferences.
 ```
 const preferences = await agent.app.bsky.actor.getPreferences();
 const savedFeeds = preferences.data.feeds.saved;
