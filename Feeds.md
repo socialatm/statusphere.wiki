@@ -17,6 +17,8 @@ If the actor has not created any feeds it returns undefined.
 
 ### get the default Bluesky feeds
 
+If you want just the Bluesky feeds you can do this but they are also included below.
+
 ```
 const defaultFeeds = await agent.app.bsky.feed.getFeedGenerators({
   feeds: [
