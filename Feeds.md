@@ -1,5 +1,7 @@
 ### Get feeds that an actor created
 
+If the actor has not created any feeds it returns undefined.
+
 ```
 // Fetch the user's feeds
 			const id: string = agent.did!;
