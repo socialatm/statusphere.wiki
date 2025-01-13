@@ -85,9 +85,11 @@ export const createRouter = (ctx: AppContext) => {
 ### index.ts
 This modular approach offers several benefits:
 
-Each route group is in its own file for better maintainability
-Shared utilities are centralized
-Easier testing of individual route groups
-Better code organization and separation of concerns
-Simpler file navigation and debugging
-You can group routes by feature (auth, status, profile) or by resource type (api, views, static). The main router then composes these sub-routers into a complete routing system.
+* Each route group is in its own file for better maintainability
+* Shared utilities are centralized
+* Easier testing of individual route groups
+* Better code organization and separation of concerns
+* Simpler file navigation and debugging
+* You can group routes by feature (auth, status, profile) or by resource type (api, views, static). 
+
+The main router then composes these sub-routers into a complete routing system.
