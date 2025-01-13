@@ -36,6 +36,7 @@ export const createAuthRouter = (ctx: AppContext) => {
 ```
 
 ### auth.ts
+```
 import express from 'express'
 import { handler, getSessionAgent } from './utils'
 import { AppContext } from '#/index'
@@ -49,12 +50,9 @@ export const createStatusRouter = (ctx: AppContext) => {
 
   return router
 }
+```
 
-Copy
-
-Apply
-
-status.ts
+### status.ts
 Create a utils file for shared functions:
 export { handler, getSessionAgent } // Move the helper functions here
 
