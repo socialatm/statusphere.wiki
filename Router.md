@@ -1,14 +1,8 @@
 ### routes.ts
  
-statusphere
-Current RepositoryCurrent Repository
+statusphere:
  how to move the routes into separate files?
 
-
-
-Context
-— 2 items
-Claude 3.5 Sonnet (New)
 Here's a clean approach to organize the routes into separate files:
 
 First, create a new directory structure:
