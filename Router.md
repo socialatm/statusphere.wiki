@@ -54,13 +54,11 @@ export const createStatusRouter = (ctx: AppContext) => {
 
 ### status.ts
 Create a utils file for shared functions:
+```
 export { handler, getSessionAgent } // Move the helper functions here
+```
 
-Copy
-
-Apply
-
-utils.ts
+### utils.ts
 Update the main routes file:
 import { createAuthRouter } from './auth'
 import { createStatusRouter } from './status'
