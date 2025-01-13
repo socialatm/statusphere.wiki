@@ -11,6 +11,7 @@ mkdir -p src/routes/api
 ```
 
 Create separate route files for logical groupings. For example:
+```
 import express from 'express'
 import { handler, getSessionAgent } from './utils'
 import { AppContext } from '#/index'
@@ -32,12 +33,9 @@ export const createAuthRouter = (ctx: AppContext) => {
 
   return router
 }
+```
 
-Copy
-
-Apply
-
-auth.ts
+### auth.ts
 import express from 'express'
 import { handler, getSessionAgent } from './utils'
 import { AppContext } from '#/index'
