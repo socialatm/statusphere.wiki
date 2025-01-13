@@ -60,6 +60,7 @@ export { handler, getSessionAgent } // Move the helper functions here
 
 ### utils.ts
 Update the main routes file:
+```
 import { createAuthRouter } from './auth'
 import { createStatusRouter } from './status'
 // Import other route modules
@@ -79,12 +80,9 @@ export const createRouter = (ctx: AppContext) => {
 
   return router
 }
+```
 
-Copy
-
-Apply
-
-index.ts
+### index.ts
 This modular approach offers several benefits:
 
 Each route group is in its own file for better maintainability
