@@ -6,11 +6,9 @@ statusphere:
 Here's a clean approach to organize the routes into separate files:
 
 First, create a new directory structure:
+```
 mkdir -p src/routes/api
-
-Copy
-
-Execute
+```
 
 Create separate route files for logical groupings. For example:
 import express from 'express'
