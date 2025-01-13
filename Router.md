@@ -1,7 +1,4 @@
-Avatar for socialatm
-Ray
-
-routes.ts
+### routes.ts
  
 statusphere
 Current RepositoryCurrent Repository
