@@ -1,0 +1,1 @@
+[TypeScript Object Extending Types](https://www.geeksforgeeks.org/typescript-object-extending-types/)
